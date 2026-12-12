@@ -15,6 +15,50 @@ header{position:sticky;top:0;z-index:20;background:#fffaffed;backdrop-filter:blu
 .hero{position:relative;background:#f5eff8}.hero-img{position:relative;aspect-ratio:1.55;max-height:650px;overflow:hidden}.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}.hero-actions{position:absolute;left:0;right:0;bottom:8%;display:flex;justify-content:center;gap:16px;padding:0 5%}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;padding:12px 26px;border:1px solid var(--purple);background:#fff;color:var(--deep);font-weight:600;box-shadow:0 5px 18px #3b28521a;transition:.2s}.btn.primary{background:var(--deep);color:#fff;border-color:var(--deep)}.btn:hover{transform:translateY(-2px);opacity:.9}.hero-note{text-align:center;padding:25px 16px 32px;color:var(--deep);font-family:"Yu Mincho",serif;letter-spacing:.08em}.hero-note strong{display:block;font-size:clamp(1.35rem,3vw,2rem);font-weight:500}.hero-note span{font-family:inherit;color:var(--muted);font-size:.9rem}
 section{padding:72px 0}.tint{background:#f4eff7}.section-head{text-align:center;margin-bottom:30px}.section-head small{font-size:.7rem;letter-spacing:.24em;color:var(--purple)}h2{font-family:"Yu Mincho",serif;font-size:clamp(1.55rem,3vw,2rem);font-weight:500;letter-spacing:.1em;margin:5px 0;color:var(--deep)}.section-head h2:after{content:"";display:block;width:42px;height:1px;background:var(--gold);margin:12px auto 0}.lead{max-width:720px;text-align:center;margin:0 auto;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:0 8px 25px #5c45620a}.symbol{font-size:1.55rem;color:var(--purple)}.card h3{font-size:1rem;color:var(--deep);margin:8px 0}.card p{font-size:.88rem;color:var(--muted);margin:0}.price{font-family:"Yu Mincho",serif;font-size:2rem;color:var(--deep);line-height:1.4;margin:8px 0}.price small{font-size:.9rem}.featured{border:1px solid #c8b5d6;background:#fffaff}.badge{display:inline-block;background:var(--pale);color:var(--deep);border-radius:30px;padding:3px 12px;font-size:.75rem}.center{text-align:center;margin-top:28px}.profile{max-width:780px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 2fr;gap:26px;align-items:center}.profile-mark{width:150px;height:150px;border-radius:50%;background:var(--pale);display:grid;place-items:center;margin:auto;color:var(--deep);font:3.5rem "Yu Mincho",serif}.profile h3{font-family:"Yu Mincho",serif;color:var(--deep);font-size:1.25rem;margin:0 0 10px}.profile p{color:var(--muted);margin:0 0 10px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tag{background:var(--pale);color:var(--deep);padding:4px 11px;border-radius:30px;font-size:.75rem}.steps{max-width:760px;margin:32px auto 0;display:grid;gap:14px}.step{display:flex;gap:18px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:14px;padding:18px 22px}.num{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pale);color:var(--deep);font-family:Georgia,serif}.step h3{margin:0;color:var(--deep);font-size:.98rem}.step p{margin:3px 0 0;color:var(--muted);font-size:.86rem}.faq{max-width:780px;margin:28px auto 0}.faq details{background:white;border:1px solid var(--line);border-radius:12px;padding:15px 20px;margin:10px 0}.faq summary{cursor:pointer;color:var(--deep);font-weight:600}.faq p{color:var(--muted);font-size:.88rem;margin:10px 0 0}.notice{max-width:780px;margin:22px auto 0;background:#f8f3fb;border-left:3px solid var(--purple);padding:16px 20px;color:var(--muted);font-size:.82rem}.quote{padding:48px 20px;text-align:center;background:linear-gradient(120deg,#eee7f4,#f8edf2);color:var(--deep);font-family:"Yu Mincho",serif;font-size:clamp(1rem,2.5vw,1.3rem);letter-spacing:.08em}.contact-box{max-width:760px;margin:auto;text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 24px}.contact-box p{color:var(--muted)}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.75rem;border-top:1px solid var(--line)}
 @media(max-width:760px){.nav{min-height:auto;padding:10px 0;align-items:center;flex-wrap:wrap}.brand{font-size:1.55rem}nav{width:100%;justify-content:space-between;gap:8px;font-size:.72rem;flex-wrap:wrap;padding-bottom:5px}.nav-cta{padding:5px 11px}.hero-img{aspect-ratio:1.05}.hero-actions{bottom:5%;gap:9px}.hero-actions .btn{padding:9px 14px;font-size:.8rem}.hero-note{padding:20px 14px 26px}section{padding:52px 0}.cards{grid-template-columns:1fr}.profile{grid-template-columns:1fr;text-align:center;padding:24px 20px}.tags{justify-content:center}.step{padding:15px}.contact-box{padding:26px 18px}}
+
+/* Responsive refinements: desktop, tablet and small phones */
+.wrap{width:min(1080px, calc(100% - 40px))}
+.nav{flex-wrap:wrap;padding:10px 0}
+nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
+.hero-img{width:100%;aspect-ratio:16/9;max-height:680px}
+.hero-img img{object-fit:cover}
+.cards>*{min-width:0}
+.card,.profile,.step,.contact-box{overflow-wrap:anywhere}
+.btn{min-height:44px;text-align:center}
+@media (min-width:761px) and (max-width:1050px){
+  .nav{align-items:center}
+  nav{gap:10px 14px;font-size:.8rem}
+  .brand{font-size:1.7rem}
+}
+@media (max-width:760px){
+  .wrap{width:min(100% - 32px, 620px)}
+  .nav{gap:8px}
+  .brand{font-size:1.5rem}
+  nav{display:flex;width:100%;justify-content:flex-start;gap:6px 8px}
+  nav a{display:inline-flex;align-items:center;min-height:40px;padding:5px 9px;border-radius:20px;background:#f5eff8}
+  nav .nav-cta{background:var(--deep);color:#fff}
+  .hero-img{aspect-ratio:4/5;max-height:none}
+  .hero-img img{object-position:center}
+  .hero-actions{left:12px;right:12px;bottom:5%;gap:8px;padding:0}
+  .hero-actions .btn{flex:1;padding:10px 8px;font-size:.82rem;min-width:0}
+  .hero-note{padding:20px 18px 26px}
+  .hero-note span{display:block;margin-top:8px}
+  .cards{grid-template-columns:1fr}
+  .profile{grid-template-columns:1fr}
+  .contact-actions{flex-direction:column;align-items:stretch}
+  .contact-actions .btn{width:100%}
+}
+@media (max-width:380px){
+  .wrap{width:calc(100% - 24px)}
+  .brand{font-size:1.35rem}
+  nav{gap:5px}
+  nav a{font-size:.68rem;padding:4px 7px}
+  .hero-img{aspect-ratio:3/4}
+  .hero-note strong{font-size:1.25rem}
+  section{padding:44px 0}
+  .card{padding:21px}
+}
+
 </style>
 </head>
 <body>
