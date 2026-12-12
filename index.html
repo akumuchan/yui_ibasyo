@@ -118,6 +118,24 @@ nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
   .hero-copy{left:50%;top:46%;width:88%;transform:translate(-50%,-50%)}
 }
 
+
+/* トップ画像の文章を左寄せにし、少し左へ配置 */
+.hero-copy{
+  left:2%;
+  right:auto;
+  transform:none;
+  text-align:left;
+}
+@media(max-width:760px){
+  .hero-copy{
+    left:2%;
+    right:auto;
+    width:86%;
+    transform:translateY(-50%);
+    text-align:left;
+  }
+}
+
 </style>
 </head>
 <body>
