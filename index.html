@@ -79,12 +79,23 @@ nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
  .hero-copy h1{font-size:.95rem}
  .hero-copy>p:last-child{font-size:.65rem}
 }
-\n</style>
+\n
+/* Japanese title placed visually over the hero illustration */
+.hero-img{position:relative}
+.hero-copy{position:absolute;z-index:2;left:4%;top:8%;width:min(56%,620px);padding:clamp(12px,2.2vw,26px);border-radius:18px;background:rgba(250,246,252,.91);color:#382546;text-align:center;box-shadow:0 8px 28px #35213b20}
+.hero-copy .hero-brand{font-family:"Yu Mincho",serif;font-size:clamp(1.1rem,2.6vw,2rem);font-weight:600;letter-spacing:.12em;margin:0 0 .35em}
+.hero-copy .hero-brand span{font-size:.62em;font-weight:400}
+.hero-copy h1{font-family:"Yu Mincho",serif;font-size:clamp(1.2rem,3vw,2.25rem);font-weight:600;letter-spacing:.08em;line-height:1.5;margin:.2em 0 .4em;color:#4d3561}
+.hero-copy>p:last-child{font-family:"Yu Mincho",serif;font-size:clamp(.78rem,1.55vw,1.05rem);line-height:1.8;margin:0}
+@media(max-width:760px){.hero-copy{left:3%;top:4%;width:58%;padding:9px 8px;border-radius:12px}.hero-copy .hero-brand{font-size:clamp(.85rem,3.8vw,1.1rem)}.hero-copy h1{font-size:clamp(.95rem,4vw,1.3rem);line-height:1.4}.hero-copy>p:last-child{font-size:clamp(.65rem,2.7vw,.8rem);line-height:1.55}}
+@media(max-width:380px){.hero-copy{width:60%;padding:7px 6px}.hero-copy h1{font-size:.9rem}.hero-copy>p:last-child{font-size:.62rem}}
+
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#home">結</a><nav aria-label="メインナビゲーション"><a href="#service">傾聴サービス</a><a href="#price">料金</a><a href="#flow">ご利用の流れ</a><a href="#profile">プロフィール</a><a href="#faq">よくある質問</a><a class="nav-cta" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">予約する</a></nav></div></header>
 <main id="home">
-<div class="hero"><div class="hero-img"><img src="assets/hero-banner-bob.webp" alt="月明かりの下で本を読む女性のイラスト。"><div class="hero-actions"><a class="btn" href="http://lin.ee/xWOOhT4" target="_blank" rel="noopener noreferrer">公式LINE</a><a class="btn primary" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">予約する</a></div></div><div class="hero-note"><strong>あなたの心に、そっと寄り添う場所。</strong><span>話したいことがまとまっていなくても大丈夫。あなたのペースでお話しください。</span></div></div>
+<div class="hero"><div class="hero-img"><img src="assets/hero-banner-bob.webp" alt="月明かりの下で本を読む女性のイラスト。"><div class="hero-copy"><p class="hero-brand">結 <span>（ゆい）公式サイト</span></p><h1>心に、小さな居場所を。</h1><p>つらい夜も、がんばれない日も、ここに立ち寄って、少しだけ心をゆるめていきませんか。</p></div><div class="hero-actions"><a class="btn" href="http://lin.ee/xWOOhT4" target="_blank" rel="noopener noreferrer">公式LINE</a><a class="btn primary" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">予約する</a></div></div><div class="hero-note"><strong>あなたの心に、そっと寄り添う場所。</strong><span>話したいことがまとまっていなくても大丈夫。あなたのペースでお話しください。</span></div></div>
 <section id="service"><div class="wrap"><div class="section-head"><small>LISTENING SERVICE</small><h2>結の傾聴サービス</h2></div><p class="lead">誰かに話を聴いてほしいとき、気持ちを整理したいとき。結は、あなたの言葉を急かさず、評価せず、丁寧にお聴きします。うまく話そうとしなくても大丈夫です。</p><div class="cards"><article class="card"><div class="symbol">☏</div><h3>電話でお話し</h3><p>声を通して、ゆっくりお話しいただけます。顔を見せる必要はありません。</p></article><article class="card"><div class="symbol">⌁</div><h3>オンラインでお話し</h3><p>ご自宅など、落ち着ける場所からご利用いただけます。利用方法は予約後にご案内します。</p></article><article class="card"><div class="symbol">♡</div><h3>こんなお話をどうぞ</h3><p>日々の悩みや不安、人間関係、寂しさ、うれしかったこと。テーマは自由です。</p></article></div></div></section>
 <section id="price" class="tint"><div class="wrap"><div class="section-head"><small>PRICE</small><h2>料金について</h2></div><p class="lead">初めての方にも安心してお試しいただけるよう、初回15分無料の時間をご用意しています。</p><div class="cards"><article class="card featured"><span class="badge">初めての方</span><h3>初回お試し</h3><div class="price">無料</div><p>15分・お一人様1回限り</p></article><article class="card"><h3>30分プラン</h3><div class="price">1,000円</div><p>日々の出来事や気持ちを、少し話してみたい方に。</p></article><article class="card"><h3>60分プラン</h3><div class="price">1,800円</div><p>時間をかけて、ゆっくり気持ちを言葉にしたい方に。</p></article></div><div class="notice"><strong>ご予約・お支払いについて</strong><br>・予約は24時間受け付けています。<br>・実際の傾聴対応時間は、予約時に個別にご案内します。<br>・電話／オンラインに対応しています。<br>・複数のお支払い方法をご用意しています。利用可能な方法は予約時にご案内します。<br>・延長をご希望の場合は、事前にご相談ください。</div><div class="center"><a class="btn primary" href="https://tol-app.jp/s/yapd3kkbs1vtw66w6m32" target="_blank" rel="noopener noreferrer">空き状況を確認して予約する</a></div></div></section>
 <div class="quote">「自分に優しく生きていてほしい。」<br>自分だけは、自分の味方でいてあげてほしい。</div>
